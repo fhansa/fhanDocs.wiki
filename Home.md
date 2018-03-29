@@ -14,15 +14,23 @@ Misc documentation for PI and Arduino of things that are commonly used in projec
 
 2. Setup WiFi
 * Create wpa_supplicant.conf file on root
+
 ` country=SE`
-` ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev`
+
+`ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev`
+
 ` update_config=1`
 
 ` network={`
+
 `     ssid="your_real_wifi_ssid"`
+
 `     scan_ssid=1`
+
 `     psk="your_real_password"`
+
 `     key_mgmt=WPA-PSK`
+
 ` }`
 
 3. Enable SSH
@@ -34,3 +42,6 @@ Misc documentation for PI and Arduino of things that are commonly used in projec
 * change host name
 * enable password less ssh: https://www.raspberrypi.org/documentation/remote-access/ssh/passwordless.md
 * enable remote editing using visual code: https://codepen.io/ginfuru/post/remote-editing-files-with-ssh
+
+
+## Magic Mirror on Stretch Lite
