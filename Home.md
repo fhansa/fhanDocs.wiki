@@ -45,3 +45,14 @@ Misc documentation for PI and Arduino of things that are commonly used in projec
 
 
 ## Magic Mirror on Stretch Lite
+`sudo apt-get update`
+
+`sudo apt-get upgrade`
+
+# Xserver
+
+`sudo apt-get install xinit xserver-xorg`
+
+`sudo apt-get install lxde-core`
+
+`sudo apt-get install lightdm`
