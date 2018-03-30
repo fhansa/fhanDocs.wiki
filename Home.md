@@ -43,6 +43,11 @@ Misc documentation for PI and Arduino of things that are commonly used in projec
 * enable password less ssh: https://www.raspberrypi.org/documentation/remote-access/ssh/passwordless.md
 * enable remote editing using visual code: https://codepen.io/ginfuru/post/remote-editing-files-with-ssh
 
+## Enable VNC for MAC
+Need to change authentication mode to VNC passwd
+(https://www.realvnc.com/en/connect/docs/man/vncpasswd.html)
+
+`sudo vncpasswd -type AdminPassword -service`
 
 ## Magic Mirror on Stretch Lite
 * https://github.com/MichMich/MagicMirror/wiki/Jessie-Lite-Installation-Guide
