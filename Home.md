@@ -51,3 +51,5 @@ Need to change authentication mode to VNC passwd
 
 ## Magic Mirror on Stretch Lite
 * https://github.com/MichMich/MagicMirror/wiki/Jessie-Lite-Installation-Guide
+# Pi Zero
+* https://forum.magicmirror.builders/topic/1183/how-i-got-my-magic-mirror-working-on-a-raspberry-pi-0-zero/2
