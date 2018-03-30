@@ -50,8 +50,25 @@ Need to change authentication mode to VNC passwd
 `sudo vncpasswd -type AdminPassword -service`
 
 ## Magic Mirror on Stretch Lite
+
+
 * https://github.com/MichMich/MagicMirror/wiki/Jessie-Lite-Installation-Guide
 # Pi Zero
 * https://forum.magicmirror.builders/topic/1183/how-i-got-my-magic-mirror-working-on-a-raspberry-pi-0-zero/2
+* http://emmanuelcontreras.com/how-to/how-to-create-a-magic-mirror-2-with-pi-zero-w/
+
 
 https://forum.magicmirror.builders/topic/1183/how-i-got-my-magic-mirror-working-on-a-raspberry-pi-0-zero/157
+
+#Adafruit 3.5'' display
+* Install
+https://learn.adafruit.com/adafruit-pitft-3-dot-5-touch-screen-for-raspberry-pi?view=all
+
+* Backlight: 
+To turn the backlight off run
+
+`sudo sh -c 'echo "0" > /sys/class/backlight/soc\:backlight/brightness'`
+
+To turn it back on, run
+
+`sudo sh -c 'echo "1" > /sys/class/backlight/soc\:backlight/brightness'`
