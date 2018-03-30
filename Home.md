@@ -68,6 +68,8 @@ https://forum.magicmirror.builders/topic/1183/how-i-got-my-magic-mirror-working-
 https://learn.adafruit.com/adafruit-pitft-3-dot-5-touch-screen-for-raspberry-pi?view=all
 
 * Backlight: 
+https://learn.adafruit.com/pages/5579/elements/2859120/download
+
 To turn the backlight off run
 
 `sudo sh -c 'echo "0" > /sys/class/backlight/soc\:backlight/brightness'`
