@@ -60,6 +60,9 @@ Need to change authentication mode to VNC passwd
 
 https://forum.magicmirror.builders/topic/1183/how-i-got-my-magic-mirror-working-on-a-raspberry-pi-0-zero/157
 
+* GPIO: `sudo apt-get install wiringpi`
+
+
 #Adafruit 3.5'' display
 * Install
 https://learn.adafruit.com/adafruit-pitft-3-dot-5-touch-screen-for-raspberry-pi?view=all
