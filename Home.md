@@ -62,6 +62,8 @@ https://forum.magicmirror.builders/topic/1183/how-i-got-my-magic-mirror-working-
 
 * GPIO: `sudo apt-get install wiringpi`
 
+http://gpiozero.readthedocs.io/en/stable/index.html
+
 gpio -g mode 18 pwm
 gpio pwmc 1000
 
