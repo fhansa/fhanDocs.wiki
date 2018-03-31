@@ -84,7 +84,8 @@ To turn it back on, run
 
 
 
-* Framebuffer Driver
+## Framebuffer Driver
+https://github.com/notro/fbtft/wiki/Framebuffer-use
 sudo apt-get install xserver-xorg-video-fbdev
 
 Create file: /usr/share/X11/xorg.conf.d/99-fbdev.conf
