@@ -81,3 +81,17 @@ To turn the backlight off run
 To turn it back on, run
 
 `sudo sh -c 'echo "1" > /sys/class/backlight/soc\:backlight/brightness'`
+
+
+
+* Framebuffer Driver
+sudo apt-get install xserver-xorg-video-fbdev
+
+Create file: /usr/share/X11/xorg.conf.d/99-fbdev.conf
+Section "Device"  
+  Identifier "myfb"
+  Driver "fbdev"
+  Option "fbdev" "/dev/fb1"
+EndSection
+
+FRAMEBUFFER=/dev/fb1 startx
