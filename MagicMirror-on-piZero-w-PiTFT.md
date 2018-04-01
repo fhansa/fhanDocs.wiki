@@ -1,6 +1,58 @@
 # Setup
 
+## Installation on Stretch Lite
+* https://github.com/MichMich/MagicMirror/wiki/Jessie-Lite-Installation-Guide
+## Pi Zero
+* https://forum.magicmirror.builders/topic/1183/how-i-got-my-magic-mirror-working-on-a-raspberry-pi-0-zero/2
+* http://emmanuelcontreras.com/how-to/how-to-create-a-magic-mirror-2-with-pi-zero-w/
 
+https://forum.magicmirror.builders/topic/1183/how-i-got-my-magic-mirror-working-on-a-raspberry-pi-0-zero/157
+
+### GPIO
+* GPIO: `sudo apt-get install wiringpi`
+
+http://gpiozero.readthedocs.io/en/stable/index.html
+
+gpio -g mode 18 pwm
+gpio pwmc 1000
+
+gpio -g pwm 18 100
+
+gpio -g pwm 18 1023
+
+##Adafruit 3.5'' display
+* Install
+https://learn.adafruit.com/adafruit-pitft-3-dot-5-touch-screen-for-raspberry-pi?view=all
+
+* Midori - xinit !!! DO NOT USE MIDORI - USE CHROMIUM BROWSER FOR BETTER SUPPORT
+https://www.raspberrypi.org/forums/viewtopic.php?t=29883
+
+
+* Backlight: 
+https://learn.adafruit.com/pages/5579/elements/2859120/download
+
+To turn the backlight off run
+
+`sudo sh -c 'echo "0" > /sys/class/backlight/soc\:backlight/brightness'`
+
+To turn it back on, run
+
+`sudo sh -c 'echo "1" > /sys/class/backlight/soc\:backlight/brightness'`
+
+
+
+## Framebuffer Driver
+https://github.com/notro/fbtft/wiki/Framebuffer-use
+sudo apt-get install xserver-xorg-video-fbdev
+
+Create file: /usr/share/X11/xorg.conf.d/99-fbdev.conf
+Section "Device"  
+  Identifier "myfb"
+  Driver "fbdev"
+  Option "fbdev" "/dev/fb1"
+EndSection
+
+FRAMEBUFFER=/dev/fb1 startx
 
 ### CSS 
 FullScreen overlay (used for touch navigation)
