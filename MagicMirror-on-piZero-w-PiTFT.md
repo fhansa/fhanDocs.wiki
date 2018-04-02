@@ -58,3 +58,6 @@ FRAMEBUFFER=/dev/fb1 startx
 FullScreen overlay (used for touch navigation)
 
 https://www.w3schools.com/howto/howto_js_fullscreen_overlay.asp
+
+## ALternatives
+https://github.com/pfarnach/magic-mirror
