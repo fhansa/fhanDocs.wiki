@@ -54,10 +54,16 @@ EndSection
 
 FRAMEBUFFER=/dev/fb1 startx
 
-### CSS 
+## CSS 
 FullScreen overlay (used for touch navigation)
 
 https://www.w3schools.com/howto/howto_js_fullscreen_overlay.asp
 
-## ALternatives
+## Alternatives
 https://github.com/pfarnach/magic-mirror
+Tkinter - python
+https://stackoverflow.com/questions/7966119/display-fullscreen-mode-on-tkinter
+
+## EVDEV - touch handling on server side
+http://python-evdev.readthedocs.io/en/latest/tutorial.html#accessing-evdev-constants
+
