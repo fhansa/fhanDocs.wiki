@@ -69,3 +69,5 @@ http://python-evdev.readthedocs.io/en/latest/tutorial.html#accessing-evdev-const
 
 https://github.com/shbatm/MMM-KeyBindings/blob/master/evdev_daemon.py
 
+## APDS 9960 - Raspberry Pi Gesture reqonizer
+https://github.com/liske/python-apds9960
