@@ -67,3 +67,5 @@ https://stackoverflow.com/questions/7966119/display-fullscreen-mode-on-tkinter
 ## EVDEV - touch handling on server side
 http://python-evdev.readthedocs.io/en/latest/tutorial.html#accessing-evdev-constants
 
+https://github.com/shbatm/MMM-KeyBindings/blob/master/evdev_daemon.py
+
