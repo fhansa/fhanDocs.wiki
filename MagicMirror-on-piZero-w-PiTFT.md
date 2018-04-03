@@ -74,3 +74,11 @@ https://github.com/liske/python-apds9960 <== GOOD
 
 Wiring:
 https://justinwoodman.wordpress.com/2014/11/15/using-the-apds-9960-rgb-proximity-and-gesture-sensor-with-the-raspberry-pi-2/
+
+## Enable i2C and install python support
+`sudo apt-get install python-dev python-rpi.gpio`
+
+`sudo apt-get install -y python-smbus`
+
+`sudo apt-get install -y i2c-tools`
+https://learn.adafruit.com/adafruits-raspberry-pi-lesson-4-gpio-setup/configuring-i2c
