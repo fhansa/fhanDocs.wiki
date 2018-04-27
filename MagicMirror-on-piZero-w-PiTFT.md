@@ -82,6 +82,8 @@ https://justinwoodman.wordpress.com/2014/11/15/using-the-apds-9960-rgb-proximity
 https://learn.adafruit.com/adafruits-raspberry-pi-lesson-4-gpio-setup/configuring-i2c
 
 ## pm2
+mmstart.sh
+
     `#!/bin/bash`
     `cd ~/MagicMirror`
     `node serveronly &`
