@@ -13,7 +13,7 @@ https://forum.magicmirror.builders/topic/1183/how-i-got-my-magic-mirror-working-
 
 http://gpiozero.readthedocs.io/en/stable/index.html
 
-gpio -g mode 18 pwm
+gpio -g mode 18 pwm 
 gpio pwmc 1000
 
 gpio -g pwm 18 100
@@ -76,16 +76,14 @@ Wiring:
 https://justinwoodman.wordpress.com/2014/11/15/using-the-apds-9960-rgb-proximity-and-gesture-sensor-with-the-raspberry-pi-2/
 
 ## Enable i2C and install python support
-`sudo apt-get install python-dev python-rpi.gpio`
-
-`sudo apt-get install -y python-smbus`
-
-`sudo apt-get install -y i2c-tools`
+    `sudo apt-get install python-dev python-rpi.gpio`
+    `sudo apt-get install -y python-smbus`
+    `sudo apt-get install -y i2c-tools`
 https://learn.adafruit.com/adafruits-raspberry-pi-lesson-4-gpio-setup/configuring-i2c
 
 ## pm2
-> #!/bin/bash
-> cd ~/MagicMirror
-> node serveronly &
-> sleep 20
-> FRAMEBUFFER=/dev/fb1 sudo xinit /home/pi/start_browser.sh
+    `#!/bin/bash`
+    `cd ~/MagicMirror`
+    `node serveronly &`
+    `sleep 20`
+    `FRAMEBUFFER=/dev/fb1 sudo xinit /home/pi/start_browser.sh`
