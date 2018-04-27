@@ -91,6 +91,7 @@ mmstart.sh
     `FRAMEBUFFER=/dev/fb1 sudo xinit /home/pi/start_browser.sh`
 
 startbrowser.sh
+
     `#!/bin/sh`
     `unclutter &`
     `xset -dpms # disable DPMS (Energy Star) features.`
