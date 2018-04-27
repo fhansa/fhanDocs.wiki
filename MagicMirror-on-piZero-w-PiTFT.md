@@ -84,3 +84,8 @@ https://justinwoodman.wordpress.com/2014/11/15/using-the-apds-9960-rgb-proximity
 https://learn.adafruit.com/adafruits-raspberry-pi-lesson-4-gpio-setup/configuring-i2c
 
 ## pm2
+> #!/bin/bash
+> cd ~/MagicMirror
+> node serveronly &
+> sleep 20
+> FRAMEBUFFER=/dev/fb1 sudo xinit /home/pi/start_browser.sh
