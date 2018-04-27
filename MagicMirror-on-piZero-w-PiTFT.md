@@ -84,11 +84,11 @@ https://learn.adafruit.com/adafruits-raspberry-pi-lesson-4-gpio-setup/configurin
 ## pm2
 mmstart.sh
 
-    `#!/bin/bash`
-    `cd ~/MagicMirror`
-    `node serveronly &`
-    `sleep 20`
-    `FRAMEBUFFER=/dev/fb1 sudo xinit /home/pi/start_browser.sh`
+    #!/bin/bash
+    cd ~/MagicMirror
+    node serveronly &
+    sleep 20
+    FRAMEBUFFER=/dev/fb1 sudo xinit /home/pi/start_browser.sh
 
 startbrowser.sh
 
