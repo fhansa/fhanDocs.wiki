@@ -92,10 +92,10 @@ mmstart.sh
 
 startbrowser.sh
 
-    `#!/bin/sh`
-    `unclutter &`
-    `xset -dpms # disable DPMS (Energy Star) features.`
-    `xset s off # disable screen saver`
-    `xset s noblank # don’t blank the video device`
-    `matchbox-window-manager &`
-    `chromium-browser --kiosk --no-sandbox http://localhost:3000`
+    #!/bin/sh
+    unclutter &
+    xset -dpms # disable DPMS (Energy Star) features.
+    xset s off # disable screen saver
+    xset s noblank # don’t blank the video device
+    matchbox-window-manager &
+    chromium-browser --kiosk --no-sandbox http://localhost:3000
