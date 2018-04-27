@@ -82,3 +82,5 @@ https://justinwoodman.wordpress.com/2014/11/15/using-the-apds-9960-rgb-proximity
 
 `sudo apt-get install -y i2c-tools`
 https://learn.adafruit.com/adafruits-raspberry-pi-lesson-4-gpio-setup/configuring-i2c
+
+## pm2
