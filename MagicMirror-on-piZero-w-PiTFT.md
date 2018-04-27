@@ -99,3 +99,7 @@ startbrowser.sh
     xset s noblank # don’t blank the video device
     matchbox-window-manager &
     chromium-browser --kiosk --no-sandbox http://localhost:3000
+
+Stop MM
+    pkill -15 Xorg
+ 
