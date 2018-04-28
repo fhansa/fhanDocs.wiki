@@ -14,6 +14,7 @@ Misc documentation for PI and Arduino of things that are commonly used in projec
 
 2. Setup WiFi
 * Create wpa_supplicant.conf file on root
+
     country=SE
     ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
     update_config=1
