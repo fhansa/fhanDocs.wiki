@@ -15,23 +15,16 @@ Misc documentation for PI and Arduino of things that are commonly used in projec
 2. Setup WiFi
 * Create wpa_supplicant.conf file on root
 
-` country=SE`
+    country=SE
+    ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
+    update_config=1
 
-`ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev`
-
-` update_config=1`
-
-` network={`
-
-`     ssid="your_real_wifi_ssid"`
-
-`     scan_ssid=1`
-
-`     psk="your_real_password"`
-
-`     key_mgmt=WPA-PSK`
-
-` }`
+    network={
+        ssid="your_real_wifi_ssid"
+        scan_ssid=1
+        psk="your_real_password"
+        key_mgmt=WPA-PSK`
+    }
 
 3. Enable SSH
 
