@@ -2,6 +2,10 @@
 https://www.home-assistant.io/docs/installation/raspberry-pi/
 
 #Node-Red
+Nodejs and npm
+sudo apt-get install nodejs npm
+
+https://nodered.org/docs/hardware/raspberrypi
 
 #Mosquitto
 https://alexkychen.wordpress.com/2017/11/09/install-mosquitto-on-raspbian-stretch/
