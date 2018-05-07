@@ -12,3 +12,7 @@ https://alexkychen.wordpress.com/2017/11/09/install-mosquitto-on-raspbian-stretc
 
 # Homekit using homebridge
 https://snillevilla.se/styr-din-home-assistant-med-homekit-och-siri-via-homebridge/
+
+## Other links
+###ESP8266 with mqtt in homebridge
+https://github.com/corbanmailloux/esp-mqtt-rgb-led
