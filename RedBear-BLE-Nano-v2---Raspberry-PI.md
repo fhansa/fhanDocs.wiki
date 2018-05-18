@@ -8,6 +8,15 @@ sudo pip install PyBluez
 https://www.jaredwolff.com/blog/get-started-with-bluetooth-low-energy/
 
 ##Useful links
+https://www.raspberrypi.org/forums/viewtopic.php?t=199308
+https://github.com/rlangoy/bluepy_examples_nRF51822_mbed
 
 http://blog.whatgeek.com.pt/2015/09/bluetooth-communication-between-raspberry-pi-and-arduino/
 http://www.uugear.com/portfolio/bluetooth-communication-between-raspberry-pi-and-arduino/
+
+## ISSUES
+Yes, my friend, ive updated to the lastest version of debian and the lastest version of bluez... Than i received another issue, that ive resolved with some help from another forum. The bluez is not able to deal with low energy modules directly, you must enable this function explicit with:
+
+btmgmt le on
+btmgmt bredr off
+
