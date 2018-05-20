@@ -14,6 +14,8 @@ https://github.com/rlangoy/bluepy_examples_nRF51822_mbed
 http://blog.whatgeek.com.pt/2015/09/bluetooth-communication-between-raspberry-pi-and-arduino/
 http://www.uugear.com/portfolio/bluetooth-communication-between-raspberry-pi-and-arduino/
 
+Interrupt: https://gist.github.com/sandeepmistry/6a6dfe9021b19bfddd60
+
 ## BLE -> 
 NodeJS : https://github.com/noble/noble
 
