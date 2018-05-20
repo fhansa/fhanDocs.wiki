@@ -27,3 +27,7 @@ Yes, my friend, ive updated to the lastest version of debian and the lastest ver
 btmgmt le on
 btmgmt bredr off
 
+## I2c on NANO
+https://github.com/RedBearLab/nRF51822-Arduino/issues/38#issuecomment-186752735
+
+
