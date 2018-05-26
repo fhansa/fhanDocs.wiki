@@ -42,5 +42,6 @@ Need to change authentication mode to VNC passwd
 
 `sudo vncpasswd -type AdminPassword -service`
 
-#Backup PI
+# Backup PI
 http://www.daniel-net.de/index.php/it-technik/tutorials/154-remote-backup-your-raspberry-pi-with-ssh-via-terminal
+https://www.megaleecher.net/Best_Raspberry_Pi_Hot_Backup_Shell_Script
