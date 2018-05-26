@@ -1,3 +1,7 @@
+# Guide HomeAssistant
+https://www.automatiserar.se/guide-home-assistant/
+
+
 # Manual HomeAssistant
 https://www.home-assistant.io/docs/installation/raspberry-pi/
 
