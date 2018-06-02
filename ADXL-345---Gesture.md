@@ -1,0 +1,10 @@
+# ADXL 345 Gesture
+
+## Useful links
+* Mems - roll and pitch https://morf.lv/mems-part-1-guide-to-using-accelerometer-adxl345
+* Adafruit/Sparkfun - calibration
+  - https://learn.adafruit.com/adxl345-digital-accelerometer/programming
+  - https://learn.sparkfun.com/tutorials/accelerometer-basics
+* Simple robot hand gesture:
+  - https://www.hackster.io/Sikkandar/robot-movement-by-hand-gesture-8eed81
+
