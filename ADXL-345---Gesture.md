@@ -8,3 +8,6 @@
 * Simple robot hand gesture:
   - https://www.hackster.io/Sikkandar/robot-movement-by-hand-gesture-8eed81
 
+* Code 
+  - https://github.com/Seeed-Studio/Gesture_Recognition
+
