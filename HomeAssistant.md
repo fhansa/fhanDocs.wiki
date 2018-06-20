@@ -20,3 +20,7 @@ https://snillevilla.se/styr-din-home-assistant-med-homekit-och-siri-via-homebrid
 ## Other links
 ###ESP8266 with mqtt in homebridge
 https://github.com/corbanmailloux/esp-mqtt-rgb-led
+
+## Xiaomi 
+
+* http://www.justsmarthomes.com/viewtopic.php?t=3269
