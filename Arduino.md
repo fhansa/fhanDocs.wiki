@@ -11,3 +11,6 @@
 * Code 
   - https://github.com/Seeed-Studio/Gesture_Recognition
 
+# IR 
+
+https://arduino.stackexchange.com/questions/35190/increase-ir-transmitter-directivity-and-range
