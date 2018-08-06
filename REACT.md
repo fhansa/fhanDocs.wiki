@@ -5,3 +5,7 @@
 
 ## Components
 * [Diagram Libraries ](https://modeling-languages.com/javascript-drawing-libraries-diagrams/)
+
+
+## Go JS
+* [Example project](https://github.com/nicolaserny/react-gojs-example)
