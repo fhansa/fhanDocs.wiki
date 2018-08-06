@@ -2,3 +2,6 @@
 * [Debugging React](https://medium.com/@baphemot/intro-to-debugging-reactjs-applications-67cf7a50b3dd)
 * [Folder structure](https://medium.com/styled-components/component-folder-pattern-ee42df37ec68)
 * [Setup react w TypeScript](https://github.com/Microsoft/TypeScript-React-Starter)
+
+## Components
+* [Diagram Libraries ](https://modeling-languages.com/javascript-drawing-libraries-diagrams/)
