@@ -13,3 +13,9 @@
 
 ## Go JS
 * [Example project](https://github.com/nicolaserny/react-gojs-example)
+
+
+# .NET CORE
+
+## TOOLS
+* [NDM](https://www.ostechnix.com/ndm-a-desktop-gui-application-for-npm/)
