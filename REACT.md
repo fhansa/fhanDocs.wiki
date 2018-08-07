@@ -10,6 +10,9 @@
 ## Components
 * [Diagram Libraries ](https://modeling-languages.com/javascript-drawing-libraries-diagrams/)
 
+### Open source libraries
+* [DiagramJS](https://github.com/bpmn-io/diagram-js)
+* [JointJS](https://www.jointjs.com/)
 
 ## Go JS
 * [Example project](https://github.com/nicolaserny/react-gojs-example)
