@@ -19,6 +19,7 @@
 
 ## Setup
 * [Dotnew new react](https://docs.microsoft.com/en-us/aspnet/core/client-side/spa/react?view=aspnetcore-2.1&tabs=visual-studio)
+* [Walkthrough medium Core, React, Redux](https://medium.com/@MaartenSikkema/using-react-redux-and-webpack-with-dotnet-core-to-build-a-modern-web-frontend-7e2d091b3ba)
 
 ## TOOLS
 * [NDM](https://www.ostechnix.com/ndm-a-desktop-gui-application-for-npm/)
