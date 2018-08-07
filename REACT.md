@@ -17,5 +17,8 @@
 
 # .NET CORE
 
+## Setup
+* [Dotnew new react](https://docs.microsoft.com/en-us/aspnet/core/client-side/spa/react?view=aspnetcore-2.1&tabs=visual-studio)
+
 ## TOOLS
 * [NDM](https://www.ostechnix.com/ndm-a-desktop-gui-application-for-npm/)
