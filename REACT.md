@@ -24,6 +24,10 @@
 * [Dotnew new react](https://docs.microsoft.com/en-us/aspnet/core/client-side/spa/react?view=aspnetcore-2.1&tabs=visual-studio)
 * [Walkthrough medium Core, React, Redux](https://medium.com/@MaartenSikkema/using-react-redux-and-webpack-with-dotnet-core-to-build-a-modern-web-frontend-7e2d091b3ba)
 
+## Documentation
+
+* [Swashbuckle API doc](https://docs.microsoft.com/en-us/aspnet/core/tutorials/getting-started-with-swashbuckle?view=aspnetcore-2.1&tabs=visual-studio-mac%2Cvisual-studio-mac-xml)
+
 ## Example
 * [Complete react app .net core](https://reactjs.net/getting-started/tutorial.html)
 
