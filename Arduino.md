@@ -14,3 +14,6 @@
 # IR 
 
 https://arduino.stackexchange.com/questions/35190/increase-ir-transmitter-directivity-and-range
+
+# CNC
+https://www.instructables.com/id/How-to-Make-Mini-Home-Made-CNC-Machine-Arduino28BJ/
