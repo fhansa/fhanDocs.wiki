@@ -17,6 +17,10 @@ https://alexkychen.wordpress.com/2017/11/09/install-mosquitto-on-raspbian-stretc
 # Homekit using homebridge
 https://snillevilla.se/styr-din-home-assistant-med-homekit-och-siri-via-homebridge/
 
+# Trådfri
+https://snillevilla.se/uppdatera-mjukvaran-i-ikea-tradfri-lampor-med-conbee/
+https://snillevilla.se/anvand-ikeas-rorelsesensor-med-home-assistant/
+
 ## Other links
 ###ESP8266 with mqtt in homebridge
 https://github.com/corbanmailloux/esp-mqtt-rgb-led
