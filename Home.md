@@ -31,6 +31,7 @@ Misc documentation for PI and Arduino of things that are commonly used in projec
 * Create empty file "ssh" on root
 
 4. Login and 
+* raspi-config
 * change password
 * change host name
 * enable password less ssh: https://www.raspberrypi.org/documentation/remote-access/ssh/passwordless.md
