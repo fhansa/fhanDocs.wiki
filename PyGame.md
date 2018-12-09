@@ -22,6 +22,9 @@ python3 -m pip install -U pygame
 
 ## Flick
 [https://github.com/PiSupply/Flick](https://github.com/PiSupply/Flick)
+For python lib:
+> cd Flick/flicklib/library
+> sudo python setup.py install
 
 ## Python using framebuffer 
 >         disp_no = os.getenv("DISPLAY")
