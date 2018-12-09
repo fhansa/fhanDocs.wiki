@@ -19,3 +19,29 @@ python3 -m pip install -U pygame
 > cd pygame
 > python3 setup.py build
 > sudo python3 setup.py install
+
+
+## Python using framebuffer 
+>         disp_no = os.getenv("DISPLAY")
+>         if disp_no:
+>             print "I'm running under X display = {0}".format(disp_no)
+>         
+>         # Check which frame buffer drivers are available
+>         # Start with fbcon since directfb hangs with composite output
+>         drivers = ['fbcon', 'directfb', 'svgalib']
+>         found = False
+>         for driver in drivers:
+>             # Make sure that SDL_VIDEODRIVER is set
+>             if not os.getenv('SDL_VIDEODRIVER'):
+>                 os.putenv('SDL_VIDEODRIVER', driver)
+>             try:
+>                 pygame.display.init()
+>             except pygame.error:
+>                 print 'Driver: {0} failed.'.format(driver)
+>                 continue
+>             found = True
+>             break
+>     
+>         if not found:
+>             raise Exception('No suitable video driver found!')
+        
